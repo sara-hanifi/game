@@ -18,7 +18,7 @@ rocketY=580
 move=0
 
 Allscore=0
-font=pygame.font.Font("freesansbold.ttf",24)
+font=pygame.font.Font("freesansbold.ttf",36)
 scoreX=20
 scoreY=20
 
